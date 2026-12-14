@@ -2,6 +2,8 @@
 
 Juego web en React donde tienes que adivinar el nombre del Pokémon que aparece en pantalla. La aplicación obtiene un Pokémon aleatorio de la [PokéAPI](https://pokeapi.co/) y muestra su ilustración en forma de silueta hasta que termina la ronda.
 
+> **Prueba el proyecto en vivo:** [reactadivinarpokemon.netlify.app](https://reactadivinarpokemon.netlify.app/)
+
 ## Cómo se hizo
 
 1. **Datos del juego.** La [PokéAPI](https://pokeapi.co/) proporciona el Pokémon y su ilustración oficial. Cada ronda elige un ID aleatorio entre 1 y 150.
